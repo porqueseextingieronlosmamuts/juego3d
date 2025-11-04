@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://cotesgfat2hr3"]
+
+[ext_resource type="AudioStream" uid="uid://tvmoun7s4no4" path="res://art/Ms. Jackson - Outkast.mp3" id="1_jxdhu"]
+
+[node name="MusicPlayer" type="AudioStreamPlayer"]
+stream = ExtResource("1_jxdhu")
+autoplay = true
